@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DVG>
+	<Version>1.0</Version>
+	<Contents>
+		<Content>
+			<GuidNameMap />
+			<AttributeList />
+			<Type>Attributes</Type>
+			<ItemRef>
+				<ArPath>/VehicleProject/System</ArPath>
+				<Uuid>CECD6701-7C83-49AB-B17A-1C7CFA37DEA8</Uuid>
+			</ItemRef>
+		</Content>
+	</Contents>
+</DVG>
