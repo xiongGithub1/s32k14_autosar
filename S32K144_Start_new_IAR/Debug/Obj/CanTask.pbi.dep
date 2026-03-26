@@ -1,0 +1,35 @@
+CanTask.pbi: \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\Source\CanTask.c \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Components\Rte_canTask.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Components/Rte_canTask_Type.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Rte_Type.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/Rte.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\_Common\Std_Types.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\_Common/Platform_Types.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\_Common/Compiler.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\Include\Compiler_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Rte_Compiler_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\Include/Cdd_Tp_Compiler_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\Include/Cdd_Com_Compiler_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Os_Compiler_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/Rte_UserTypes.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\_Common\ComStack_Types.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\_Common/Std_Types.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\ComStack_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/Rte_DataHandleType.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Rte_DataHandleType.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\Com\Com.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Com_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/Com_Types.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/Com_PBcfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/Com_Cbk.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/Com_Cot.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\Include\MemMap.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/PduR_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData/PduR_Types.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\Det\Det.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Det_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\BSW\VStdLib\vstdlib.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\Include\VStdLib_Cfg.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\PduR_Com.h \
+  F:\CBD1800257_D01_S32K1xx\Applications\S32K144_Start_new_IAR\Appl\GenData\Components/canTask_MemMap.h
